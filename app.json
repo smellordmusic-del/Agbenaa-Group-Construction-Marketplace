@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Agbenaa Construction Marketplace",
+    "slug": "agbenaa-construction-marketplace",
+    "scheme": "agbenaa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agbenaagroup.marketplace"
+    },
+    "android": {
+      "package": "com.agbenaagroup.marketplace",
+      "adaptiveIcon": {
+        "backgroundColor": "#111111"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
